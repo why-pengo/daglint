@@ -4,7 +4,7 @@
 #
 #    pip-compile --extra=dev --output-file=requirements-dev.txt pyproject.toml
 #
-black==26.3.1
+black==26.10.1
     # via daglint (pyproject.toml)
 build==1.5.0
     # via
@@ -12,7 +12,7 @@ build==1.5.0
     #   pip-tools
 bumpver==2026.1132
     # via daglint (pyproject.toml)
-certifi==2026.6.17
+certifi==2026.10.19
     # via requests
 charset-normalizer==3.4.9
     # via requests
